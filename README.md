@@ -1,2 +1,6 @@
-# databricks-ecommerce-project
-End-to-end Customer Sales ETL pipeline using Databricks, PySpark, Delta Lake and Medallion Architecture.
+# Databricks ETL Notebooks
+
+This folder contains PySpark notebooks for
+Bronze ingestion, Silver transformations,
+Gold analytics, window functions, and
+Delta Lake operations.
